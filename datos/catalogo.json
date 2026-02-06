@@ -1,0 +1,320 @@
+[{
+  "id": "crv-hb",
+  "marca": "Honda",
+  "modelo": "CR-V Hybrid",
+  "imagen_principal": "images/crv-hb/catalogo.png",
+  "ficha_tecnica": "pdf/crvhybrid.pdf",
+  "versiones": [
+    {
+      "tipo": "Touring HEV",
+      "colores_externos": [
+        { "nombre": "Blanco Platino", "ruta": "images/crv-hb/blanco.avif", "color": "images/crv-hb/touring/colores/blanco.jpg" },
+        { "nombre": "Plata Solar", "ruta": "images/crv-hb/plata.avif", "color": "images/crv-hb/touring/colores/plata.jpg" },
+        { "nombre": "Gris Cósmico", "ruta": "images/crv-hb/gris_cosmico.avif", "color": "images/crv-hb/touring/colores/gris_cosmico.jpg" },
+        { "nombre": "Negro Cristal", "ruta": "images/crv-hb/negro.avif", "color": "images/crv-hb/touring/colores/negro.jpg" }
+      ],
+      "colores_internos": []
+    },
+    {
+      "tipo": "Sport Touring HEV",
+      "colores_externos": [
+        { "nombre": "Blanco Platino", "ruta": "images/crv-hb/touring/blanco.avif", "color": "images/crv-hb/touring/colores/blanco.jpg" },
+        { "nombre": "Gris Meteoro", "ruta": "images/crv-hb/touring/gris_meteoro.avif", "color": "images/crv-hb/touring/colores/gris_meteoro.jpg" },
+        { "nombre": "Gris Cósmico", "ruta": "images/crv-hb/touring/gris_cosmico.avif", "color": "images/crv-hb/touring/colores/gris_cosmico.jpg" },
+        { "nombre": "Negro Cristal", "ruta": "images/crv-hb/touring/negro.avif", "color": "images/crv-hb/touring/colores/negro.jpg" },
+        { "nombre": "Azul Antártida", "ruta": "images/crv-hb/touring/azul.avif", "color": "images/crv-hb/touring/colores/azul.jpg" }
+      ],
+      "colores_internos": []
+    }
+  ]
+},
+ 
+  {
+    "id": "accord-hb",
+    "marca": "Honda",
+    "modelo": "Accord Hybrid",
+    "imagen_principal": "images/accord-hb/catalogo.png",
+    "ficha_tecnica": "pdf/accordhybrid2025.pdf",
+    "versiones": [
+      {
+        "tipo": "Touring HEV",
+        "colores_externos": [
+          { "nombre": "Blanco Platino", "ruta": "images/accord-hb/blanco.avif", "color": "images/accord-hb/colores/blanco.jpg" },
+          { "nombre": "Gris Cósmico", "ruta": "images/accord-hb/gris-cosmico.avif", "color": "images/accord-hb/colores/gris-cosmico.jpg" },
+          { "nombre": "Gris Meteoro", "ruta": "images/accord-hb/gris-meteoro.avif", "color": "images/accord-hb/colores/gris-meteoro.jpg" },
+          { "nombre": "Negro Cristal", "ruta": "images/accord-hb/negro.avif", "color": "images/accord-hb/colores/negro.jpg" },
+          { "nombre": "Plata Solar", "ruta": "images/accord-hb/plata.avif", "color": "images/accord-hb/colores/plata.jpg" }
+        ],
+        "colores_internos": []
+      }
+    ]
+  },
+  {
+    "id": "civic-hb",
+    "marca": "Honda",
+    "modelo": "Civic Hybrid",
+    "imagen_principal": "images/civic-hb/catalogo.png",
+    "ficha_tecnica": "pdf/civic-hybrid.pdf",
+    "versiones": [
+      {
+        "tipo": "Sport HEV",
+        "colores_externos": [
+          { "nombre": "Blanco Platino", "ruta": "images/civic-hb/blanco.avif", "color": "images/civic-hb/colores/blanco.avif" },
+          { "nombre": "Gris Cósmico", "ruta": "images/civic-hb/gris_cosmico.avif", "color": "images/civic-hb/colores/gris_cosmico.avif" },
+          { "nombre": "Negro Cristal", "ruta": "images/civic-hb/negro.avif", "color": "images/civic-hb/colores/negro.avif" },
+          { "nombre": "Rojo Rally", "ruta": "images/civic-hb/rojo.avif", "color": "images/civic-hb/colores/rojo.avif" }
+        ],
+        "colores_internos": [
+          { "nombre": "Tela Negra", "ruta": "images/civic-hb/sport/colores/tela_con_piel.avif" }
+        ]
+      },
+      {
+        "tipo": "Touring HEV",
+        "colores_externos": [
+          { "nombre": "Blanco Platino", "ruta": "images/civic-hb/touring-hev/blanco.avif", "color": "images/civic-hb/touring-hev/colores/blanco.jpg" },
+          { "nombre": "Plata Solar", "ruta": "images/civic-hb/touring-hev/plata.avif", "color": "images/civic-hb/touring-hev/colores/plata.jpg" },
+          { "nombre": "Gris Cósmico", "ruta": "images/civic-hb/touring-hev/gris_cosmico.avif", "color": "images/civic-hb/touring-hev/colores/gris_cosmico.jpg" },
+          { "nombre": "Gris Meteoro", "ruta": "images/civic-hb/touring-hev/gris_meteoro.avif", "color": "images/civic-hb/touring-hev/colores/gris_meteoro.jpg" },
+          { "nombre": "Rojo Rally", "ruta": "images/civic-hb/touring-hev/rojo.avif", "color": "images/civic-hb/touring-hev/colores/rojo.jpg" },
+          { "nombre": "Azul Océano", "ruta": "images/civic-hb/touring-hev/azul.avif", "color": "images/civic-hb/touring-hev/colores/azul.jpg" }
+        ],
+        "colores_internos": [
+          { "nombre": "Tela Negra", "ruta": "images/civic/touring/tela-negra.jpg" }
+        ]
+      }
+    ],
+    "secciones": {
+      "apariencia": {
+        "titulo": "LA EVOLUCIÓN DE UN CLÁSICO",
+        "texto": "Honda Civic Híbrido definirá tu personalidad inmediatamente, ya que muestra un diseño moderno e imponente, que capta la atención donde sea y cada elemento conecta con una función específica que lo convierte en una pieza de diseño y eficiencia sin igual.",
+        "imagenes": [
+          "/images/civic-hb/apariencia-1.jpg",
+          "/images/civic-hb/apariencia-2.jpg",
+          "/images/civic-hb/apariencia-3.jpg"
+        ]
+      }
+    }
+  
+  },
+  {
+    "id": "city",
+    "marca": "Honda",
+    "modelo": "City",
+    "imagen_principal": "images/city/catalogo.png",
+    "ficha_tecnica": "pdf/city.pdf",
+    "versiones": [
+      {
+        "tipo": "Sport CVT",
+        "colores_externos": [
+          { "nombre": "Blanco Platino", "ruta": "images/city/sport/blanco.avif", "color": "images/city/sport/colores/blanco.jpg" },
+          { "nombre": "Gris Meteoro", "ruta": "images/city/sport/gris.avif", "color": "images/city/sport/colores/gris.jpg" },
+          { "nombre": "Rojo Radiante", "ruta": "images/city/sport/rojo.avif", "color": "images/city/sport/colores/rojo.jpg" }
+        ],
+        "colores_internos": []
+      },
+      {
+        "tipo": "Prime CVT",
+        "colores_externos": [
+          { "nombre": "Blanco Platino", "ruta": "images/city/prime/blanco.avif", "color": "images/city/prime/colores/blanco.jpg" },
+          { "nombre": "Plata Lunar", "ruta": "images/city/prime/plata.avif", "color": "images/city/prime/colores/plata.jpg" }
+        ],
+        "colores_internos": []
+      },
+      {
+        "tipo": "Touring CVT",
+        "colores_externos": [
+          { "nombre": "Blanco Platino", "ruta": "images/city/touring/blanco.avif", "color": "images/city/touring/colores/blanco.jpg" },
+          { "nombre": "Gris Meteoro", "ruta": "images/city/touring/gris.avif", "color": "images/city/touring/colores/gris.jpg" },
+          { "nombre": "Rojo Radiante", "ruta": "images/city/touring/rojo.avif", "color": "images/city/touring/colores/rojo.jpg" },
+          { "nombre": "Negro Cristal", "ruta": "images/city/touring/negro.avif", "color": "images/city/touring/colores/negro.jpg" }
+        ],
+        "colores_internos": []
+      }
+    ]
+  },
+  {
+    "id": "civic",
+    "marca": "Honda",
+    "modelo": "Civic",
+    "imagen_principal": "images/civic/catalogo.png",
+    "ficha_tecnica": "pdf/civic.pdf",
+    "versiones": [
+      {
+        "tipo": "i-Style",
+        "colores_externos": [
+          { "nombre": "Blanco Platino", "ruta": "images/civic/blanco.avif", "color": "images/civic/colores/blanco.jpg" },
+          { "nombre": "Plata Solar", "ruta": "images/civic/plata.avif", "color": "images/civic/colores/plata.jpg" },
+          { "nombre": "Gris Meteoro", "ruta": "images/civic/gris-meteoro.avif", "color": "images/civic/colores/gris-meteoro.jpg" }
+        ],
+        "colores_internos": []
+      }
+    ]
+  },
+  {
+    "id": "accord",
+    "marca": "Honda",
+    "modelo": "Accord",
+    "imagen_principal": "images/accord/catalogo.png",
+    "ficha_tecnica": "pdf/accord.pdf",
+    "versiones": [
+      {
+        "tipo": "Prime",
+        "colores_externos": [
+          { "nombre": "Blanco Platino", "ruta": "images/accord/blanco.avif", "color": "images/accord/colores/blanco.jpg" },
+          { "nombre": "Negro Cristal", "ruta": "images/accord/negro.avif", "color": "images/accord/colores/negro.jpg" },
+          { "nombre": "Plata Solar", "ruta": "images/accord/plata.avif", "color": "images/accord/colores/plata.jpg" }
+        ],
+        "colores_internos": []
+      }
+    ]
+  },
+  {
+    "id": "brv",
+    "marca": "Honda",
+    "modelo": "BR-V",
+    "imagen_principal": "images/brv/catalogo.png",
+    "ficha_tecnica": "pdf/brv.pdf",
+    "versiones": [
+      {
+        "tipo": "Uniq",
+        "colores_externos": [
+          { "nombre": "Plata Lunar", "ruta": "images/brv/uniq/plata.avif", "color": "images/brv/uniq/colores/plata.jpg" },
+          { "nombre": "Negro Cristal", "ruta": "images/brv/uniq/negro.avif", "color": "images/brv/uniq/colores/negro.jpg" }
+        ],
+        "colores_internos": []
+      },
+      {
+        "tipo": "Touring",
+        "colores_externos": [
+          { "nombre": "Plata Lunar", "ruta": "images/brv/touring/plata.avif", "color": "images/brv/touring/colores/plata.jpg" },
+          { "nombre": "Gris Meteoro", "ruta": "images/brv/touring/acero.avif", "color": "images/brv/touring/colores/acero.jpg" },
+          { "nombre": "Negro Cristal", "ruta": "images/brv/touring/negro.avif", "color": "images/brv/touring/colores/negro.jpg" },
+          { "nombre": "Gris Perlado", "ruta": "images/brv/touring/blanco.avif", "color": "images/brv/touring/colores/blanco.jpg" }
+        ],
+        "colores_internos": []
+      }
+    ]
+  },
+  {
+    "id": "hrv",
+    "marca": "Honda",
+    "modelo": "HR-V",
+    "imagen_principal": "images/hrv/catalogo.png",
+    "ficha_tecnica": "pdf/hrv.pdf",
+    "versiones": [
+      {
+        "tipo": "Uniq CVT",
+        "colores_externos": [
+          { "nombre": "Plata Solar", "ruta": "images/hrv/uniq/plata.avif", "color": "images/hrv/uniq/colores/plata.jpg" },
+          { "nombre": "Blanco Platino", "ruta": "images/hrv/uniq/blanco.avif", "color": "images/hrv/uniq/colores/blanco.jpg" }
+        ],
+        "colores_internos": []
+      },
+      {
+        "tipo": "Sport",
+        "colores_externos": [
+          { "nombre": "Plata Solar", "ruta": "images/hrv/sport/plata.avif", "color": "images/hrv/sport/colores/plata.jpg" },
+          { "nombre": "Blanco Platino", "ruta": "images/hrv/sport/blanco.avif", "color": "images/hrv/sport/colores/blanco.jpg" },
+          { "nombre": "Gris Cósmico", "ruta": "images/hrv/sport/gris.avif", "color": "images/hrv/sport/colores/gris.jpg" },
+          { "nombre": "Rojo Milano", "ruta": "images/hrv/sport/rojo.avif", "color": "images/hrv/sport/colores/rojo.jpg" }
+        ],
+        "colores_internos": []
+      },
+      {
+        "tipo": "Touring",
+        "colores_externos": [
+          { "nombre": "Negro Cristal", "ruta": "images/hrv/touring/negro.avif", "color": "images/hrv/touring/colores/negro.jpg" },
+          { "nombre": "Verde Nórdico", "ruta": "images/hrv/touring/verde.avif", "color": "images/hrv/touring/colores/verde.jpg" },
+          { "nombre": "Plata Solar", "ruta": "images/hrv/touring/plata.avif", "color": "images/hrv/touring/colores/plata.jpg" },
+          { "nombre": "Blanco Platino", "ruta": "images/hrv/touring/blanco.avif", "color": "images/hrv/touring/colores/blanco.jpg" },
+          { "nombre": "Gris Cósmico", "ruta": "images/hrv/touring/gris.avif", "color": "images/hrv/touring/colores/gris.jpg" },
+          { "nombre": "Rojo Milano", "ruta": "images/hrv/touring/rojo.avif", "color": "images/hrv/touring/colores/rojo.jpg" }
+        ],
+        "colores_internos": []
+      }
+    ]
+  },
+  {
+    "id": "crv",
+    "marca": "Honda",
+    "modelo": "CR-V",
+    "imagen_principal": "images/crv/catalogo.png",
+    "ficha_tecnica": "pdf/crv.pdf",
+    "versiones": [
+      {
+        "tipo": "Turbo Plus",
+        "colores_externos": [
+          { "nombre": "Blanco Platino", "ruta": "images/crv/turbo/blanco.avif", "color": "images/crv/turbo/colores/blanco.jpg" },
+          { "nombre": "Plata Solar", "ruta": "images/crv/turbO/plata.avif", "color": "images/crv/turbo/colores/plata.jpg" },
+          { "nombre": "Negro Cristal", "ruta": "images/crv/turbo/negro.avif", "color": "images/crv/turbo/colores/negro.jpg" }
+        ],
+        "colores_internos": []
+      },
+      {
+        "tipo": "Touring",
+        "colores_externos": [
+          { "nombre": "Blanco Platino", "ruta": "images/crv/touring/blanco.avif", "color": "images/crv/touring/colores/blanco.jpg" },
+          { "nombre": "Plata Solar", "ruta": "images/crv/touring/plata.avif", "color": "images/crv/touring/colores/plata.jpg" },
+          { "nombre": "Gris Meteoro", "ruta": "images/crv/touring/gris_meteoro.avif", "color": "images/crv/touring/colores/gris_meteoro.jpg" },
+          { "nombre": "Negro Cristal", "ruta": "images/crv/touring/negro.avif", "color": "images/crv/touring/colores/negro.jpg" },
+          { "nombre": "Azul Antártida", "ruta": "images/crv/touring/azul_antartida.avif", "color": "images/crv/touring/colores/azul_antartida.jpg" }
+        ],
+        "colores_internos": []
+      }
+    ]
+  },
+  {
+    "id": "pilot",
+    "marca": "Honda",
+    "modelo": "Pilot",
+    "imagen_principal": "images/pilot/catalogo.png",
+    "ficha_tecnica": "pdf/pilot.pdf",
+    "versiones": [
+      {
+        "tipo": "Touring",
+        "colores_externos": [
+          { "nombre": "Plata Lunar", "ruta": "images/pilot/touring/plata.avif", "color": "images/pilot/touring/colores/plata.jpg" },
+          { "nombre": "Blanco Platino", "ruta": "images/pilot/touring/blanco.avif", "color": "images/pilot/touring/colores/blanco.jpg" },
+          { "nombre": "Negro Cristal", "ruta": "images/pilot/touring/negro.avif", "color": "images/pilot/touring/colores/negro.jpg" }
+        ],
+        "colores_internos": []
+      },
+      {
+        "tipo": "Black Edition",
+        "colores_externos": [
+          { "nombre": "Gris Sónico", "ruta": "images/pilot/black/gris.avif", "color": "images/pilot/black/colores/gris.jpg" },
+          { "nombre": "Blanco Platino", "ruta": "images/pilot/black/blanco.avif", "color": "images/pilot/black/colores/blanco.jpg" },
+          { "nombre": "Negro Cristal", "ruta": "images/pilot/black/negro.avif", "color": "images/pilot/black/colores/negro.jpg" }
+        ],
+        "colores_internos": []
+      }
+    ]
+  },
+  {
+    "id": "odyssey",
+    "marca": "Honda",
+    "modelo": "Odyssey",
+    "imagen_principal": "images/odyssey/catalogo.png",
+    "ficha_tecnica": "pdf/odyssey.pdf",
+    "versiones": [
+      {
+        "tipo": "Touring",
+        "colores_externos": [
+          { "nombre": "Acero", "ruta": "images/odyssey/touring/acero.avif", "color": "images/odyssey/touring/colores/acero.jpg" },
+          { "nombre": "Plata Solar", "ruta": "images/odyssey/touring/plata.avif", "color": "images/odyssey/touring/colores/plata.jpg" },
+          { "nombre": "Blanco Platino", "ruta": "images/odyssey/touring/blanco.avif", "color": "images/odyssey/touring/colores/blanco.jpg" }
+        ],
+        "colores_internos": []
+      },
+      {
+        "tipo": "Black Edition",
+        "colores_externos": [
+          { "nombre": "Gris Sónico", "ruta": "images/odyssey/black/gris-sonico.avif", "color": "images/odyssey/black/colores/gris.jpg" },
+          { "nombre": "Blanco Platino", "ruta": "images/odyssey/black/blanco.avif", "color": "images/odyssey/black/colores/blanco.jpg" }
+        ],
+        "colores_internos": []
+      }
+    ]
+  }
+  
+]
